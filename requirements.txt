@@ -1,0 +1,5 @@
+ultralytics
+numpy
+google-genai
+opencv-python
+dotenv
